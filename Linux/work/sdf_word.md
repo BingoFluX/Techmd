@@ -347,3 +347,109 @@
 - 次数:
   - 1
 
+### 2026-09-29
+
+#### a base plus offset
+
+- 发音：
+  - 英: /ə beɪs plʌs ˈɒfset/
+  - 美: /ə beɪs plʌs ˈɔːfset/
+
+- 音节：
+  - a・base・plus・off・set
+
+- 词性与释义：
+  - noun phrase. 基址加偏移量、基准值加补偿值；
+
+- 次数:
+  - 1
+
+---
+
+#### addressing scheme
+
+- 发音：
+  - 英: /əˈdresɪŋ skiːm/
+  - 美: /əˈdresɪŋ skiːm/
+
+- 音节：
+  - ad・dress・ing・scheme
+
+- 词性与释义：
+  - n. 寻址方案、编址方式、寻址机制；
+
+- 次数:
+  - 1
+
+---
+
+#### an absolute addressing scheme
+
+- 发音：
+  - 英: /ən ˈæbsəluːt əˈdresɪŋ skiːm/
+  - 美: /ən ˈæbsəluːt əˈdresɪŋ skiːm/
+
+- 音节：
+  - an・ab・so・lute・ad・dress・ing・scheme
+
+- 词性与释义：
+  - n. 绝对寻址方案；
+
+- 次数:
+  - 1
+
+---
+
+#### COMPONENTS
+
+- 发音：
+  - 英: /kəmˈpəʊnənts/
+  - 美: /kəmˈpoʊnənts/
+
+- 音节：
+  - com・po・nents
+
+- 词性与释义：
+  - n. 组成部分、部件、组件；
+  - n. 成分、组分；
+  - n. 组成单元、构成要素；
+
+- 次数:
+  - 1
+
+
+
+### 2026-09-30
+
+#### element
+
+- 发音：
+  - 英: /ˈelɪmənt/
+  - 美: /ˈelɪmənt/
+
+- 音节：
+  - el・e・ment
+
+- 词性与释义：
+  - n. 要素、基本组成部分、元素（化学）、自然环境；
+
+- 次数:
+  - 1
+
+### 2026-10-12
+
+#### Methodology
+
+- 发音：
+  - 英: /ˌmeθəˈdɒlədʒi/
+  - 美: /ˌmeθəˈdɑːlədʒi/
+
+- 音节：
+  - meth・od・ol・o・gy
+
+- 词性与释义：
+  - n. 方法论、研究方法、整套方法体系；
+
+- 次数:
+  - 1
+

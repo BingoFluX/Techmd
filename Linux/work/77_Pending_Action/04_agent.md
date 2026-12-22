@@ -84,7 +84,7 @@ codex --profile deepseek resume --all
 
 # 二、火山方舟薅羊毛
 
-## 50万token使用方法
+## 1.50万token使用方法
 
 1.
 
@@ -107,3 +107,10 @@ codex --profile deepseek resume --all
 ![image-20260911112909216](https://cdn.jsdelivr.net/gh/BingoFluX/Photos/Linux/image-20260911112909216.png)
 
 ![image-20260911134129303](https://cdn.jsdelivr.net/gh/BingoFluX/Photos/Linux/image-20260911134129303.png)
+
+## 2.sdf翻译使用
+
+![image-20261127104645507](assets/image-20261127104645507.png)
+
+-  https://ark.cn-beijing.volces.com/api/v3   base url 只填这一部分
+- 模型名字要一致，提供者随意
