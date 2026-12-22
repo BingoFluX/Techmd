@@ -59,5 +59,5 @@ Techmd
 
 ## 遗留待办（一次性）
 
-- `BingoFluX/image` 历史失效引用 11 处 + 本地路径引用 27 处：需从 Windows 端 `D:/Typroa_notes/99-Store_photo_addr/` 取回源文件后一次性迁移。
+- 图片引用迁移（2026-12-23）：原 38 处断链已迁移 26 处至 `BingoFluX/Photos` CDN。剩余 12 处（A_01 4 处、C_02 5 处、B_14 1 处、D_06 1 处、`Linux/work/77_Pending_Action/04_agent.md` 1 处）因本机缺源图暂保留，补齐原图后按同一流程迁移。
 - `Window/Y_辅助文档/` 的 PDF 资料（约 53 MB）后续考虑迁移出仓库（独立资料库 / Git LFS）。
